@@ -1,0 +1,76 @@
+@use '@/styles/variables.scss' as *;
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4rpx 16rpx;
+  border-radius: $radius-sm;
+  font-size: $font-size-xs;
+  line-height: 1.4;
+  white-space: nowrap;
+
+  &.riskMislead {
+    background-color: $color-tag-mislead-bg;
+    color: $color-type-mislead;
+  }
+
+  &.riskClaim {
+    background-color: $color-tag-claim-bg;
+    color: $color-type-claim;
+  }
+
+  &.riskRefund {
+    background-color: $color-tag-refund-bg;
+    color: $color-type-refund;
+  }
+
+  &.emotionNegative {
+    background-color: rgba(245, 63, 63, 0.1);
+    color: $color-emotion-negative;
+  }
+
+  &.emotionNeutral {
+    background-color: rgba(134, 144, 156, 0.1);
+    color: $color-emotion-neutral;
+  }
+
+  &.emotionPositive {
+    background-color: rgba(0, 180, 42, 0.1);
+    color: $color-emotion-positive;
+  }
+
+  &.statusUnverified {
+    background-color: rgba(255, 125, 0, 0.1);
+    color: $color-status-unverified;
+  }
+
+  &.statusConfirmed {
+    background-color: rgba(245, 63, 63, 0.1);
+    color: $color-status-confirmed;
+  }
+
+  &.statusExaggerated {
+    background-color: rgba(114, 46, 209, 0.1);
+    color: $color-status-exaggerated;
+  }
+
+  &.statusHandled {
+    background-color: rgba(0, 180, 42, 0.1);
+    color: $color-status-handled;
+  }
+
+  &.platform {
+    background-color: $color-tag-platform-bg;
+    color: $color-primary;
+  }
+
+  &.stage {
+    background-color: $color-tag-stage-bg;
+    color: $color-success;
+  }
+
+  &.default {
+    background-color: rgba(22, 93, 255, 0.1);
+    color: $color-primary;
+  }
+}

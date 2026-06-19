@@ -1,0 +1,147 @@
+@use '@/styles/variables.scss' as *;
+
+.card {
+  background-color: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  margin-bottom: $spacing-md;
+  box-shadow: $shadow-card;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: $spacing-md;
+}
+
+.title {
+  flex: 1;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  line-height: $line-height-tight;
+  margin-right: $spacing-sm;
+}
+
+.tagsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-xs;
+  margin-bottom: $spacing-md;
+}
+
+.section {
+  margin-bottom: $spacing-md;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.sectionTitle {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text-secondary;
+  margin-bottom: $spacing-sm;
+  display: flex;
+  align-items: center;
+
+  &::before {
+    content: '';
+    width: 6rpx;
+    height: 6rpx;
+    background-color: $color-primary;
+    border-radius: 50%;
+    margin-right: $spacing-xs;
+  }
+}
+
+.keyPointsList {
+  padding-left: $spacing-md;
+}
+
+.keyPointItem {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  line-height: $line-height-loose;
+  position: relative;
+  padding-left: $spacing-md;
+  margin-bottom: $spacing-xs;
+
+  &::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: $color-primary;
+    font-weight: $font-weight-bold;
+  }
+}
+
+.scriptBox {
+  background-color: rgba(22, 93, 255, 0.04);
+  border-left: 6rpx solid $color-primary;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+}
+
+.scriptText {
+  font-size: $font-size-sm;
+  color: $color-text-primary;
+  line-height: $line-height-loose;
+}
+
+.notesBox {
+  background-color: rgba(255, 125, 0, 0.06);
+  border-radius: $radius-md;
+  padding: $spacing-md;
+}
+
+.notesLabel {
+  font-size: $font-size-xs;
+  color: $color-warning;
+  font-weight: $font-weight-medium;
+  margin-bottom: $spacing-xs;
+}
+
+.notesText {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  line-height: $line-height-normal;
+}
+
+.actions {
+  display: flex;
+  gap: $spacing-sm;
+  margin-top: $spacing-md;
+  padding-top: $spacing-md;
+  border-top: 2rpx solid $color-divider;
+}
+
+.actionBtn {
+  @include button-reset;
+  flex: 1;
+  height: $button-height-md;
+  border-radius: $radius-button;
+  font-size: $font-size-sm;
+
+  &.primary {
+    background-color: $color-primary;
+    color: $color-text-white;
+
+    &:active {
+      opacity: 0.85;
+      transform: scale(0.98);
+    }
+  }
+
+  &.outline {
+    background-color: transparent;
+    border: 2rpx solid $color-border;
+    color: $color-text-secondary;
+
+    &:active {
+      background-color: $color-bg-hover;
+    }
+  }
+}

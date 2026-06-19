@@ -1,0 +1,60 @@
+// ============================================
+// 主题配色变量（消保声誉风险监测小程序）
+// ============================================
+
+// 品牌主题色：保险行业信任蓝
+$color-primary: #165dff;
+$color-primary-light: #4080ff;
+$color-primary-dark: #0e42d2;
+
+// 功能色
+$color-success: #00b42a;
+$color-warning: #ff7d00;
+$color-error: #f53f3f;
+$color-info: #165dff;
+
+// 业务语义色
+$color-risk-high: #f53f3f;      // 高风险-销售误导/拒赔争议
+$color-risk-medium: #ff7d00;    // 中风险-退保纠纷
+$color-risk-low: #faad14;       // 低风险
+$color-risk-resolved: #00b42a;  // 已处理
+
+// 风险类型色
+$color-type-mislead: #f53f3f;   // 销售误导
+$color-type-claim: #f53f3f;     // 拒赔争议
+$color-type-refund: #ff7d00;    // 退保纠纷
+
+// 情绪倾向色
+$color-emotion-negative: #f53f3f;  // 负面
+$color-emotion-neutral: #86909c;   // 中性
+$color-emotion-positive: #00b42a;  // 正面
+
+// 状态色
+$color-status-unverified: #ff7d00;    // 未核实
+$color-status-confirmed: #f53f3f;     // 已确认
+$color-status-exaggerated: #722ed1;   // 恶意夸大
+$color-status-handled: #00b42a;       // 已处理
+
+// 标签背景色
+$color-tag-mislead-bg: rgba(245, 63, 63, 0.1);
+$color-tag-claim-bg: rgba(245, 63, 63, 0.1);
+$color-tag-refund-bg: rgba(255, 125, 0, 0.1);
+$color-tag-platform-bg: rgba(22, 93, 255, 0.1);
+$color-tag-stage-bg: rgba(0, 180, 42, 0.1);
+
+// 背景色
+$color-bg-page: #f5f6f7;
+$color-bg-card: #ffffff;
+$color-bg-hover: #f2f3f5;
+$color-bg-header: linear-gradient(135deg, #165dff 0%, #4080ff 100%);
+
+// 文本色
+$color-text-primary: #1d2129;
+$color-text-secondary: #4e5969;
+$color-text-tertiary: #86909c;
+$color-text-disabled: #c9cdd4;
+$color-text-white: #ffffff;
+
+// 边框色
+$color-border: #e5e6eb;
+$color-divider: #f2f3f5;

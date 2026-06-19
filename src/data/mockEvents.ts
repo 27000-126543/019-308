@@ -1,0 +1,36 @@
+import { EventPackage } from '@/types/risk';
+
+export const mockEventPackages: EventPackage[] = [
+  {
+    id: 'e001',
+    title: '金盈年年年金险销售误导系列投诉',
+    riskType: 'mislead',
+    riskTypeLabel: '销售误导',
+    status: 'confirmed',
+    statusLabel: '已确认',
+    riskIds: ['r002', 'r010'],
+    riskCount: 2,
+    conclusion: '经核查，部分代理人在销售过程中存在夸大收益演示偏高演示保底利率的行为，涉及银行渠道销售误导，已启动合规调查。',
+    customerStatus: '2位客户已联系，1位同意协商解决，1位仍在沟通',
+    responsibleDept: '合规部、银保渠道部',
+    expectedReplyTime: '2026-06-21 18:00',
+    createdAt: '2026-06-18 15:00',
+    updatedAt: '2026-06-19 09:30',
+  },
+  {
+    id: 'e002',
+    title: '乐无忧医疗险等待期条款争议',
+    riskType: 'claim',
+    riskTypeLabel: '拒赔争议',
+    status: 'confirmed',
+    statusLabel: '已确认',
+    riskIds: ['r006'],
+    riskCount: 1,
+    conclusion: '客户在等待期内已出现相关症状记录，条款约定等待期90天，客户未如实告知，拒赔符合合同约定。',
+    customerStatus: '客户表示不认可结论，准备走调解程序',
+    responsibleDept: '理赔部、法务部',
+    expectedReplyTime: '2026-06-20 17:00',
+    createdAt: '2026-06-18 10:00',
+    updatedAt: '2026-06-18 20:00',
+  },
+];
